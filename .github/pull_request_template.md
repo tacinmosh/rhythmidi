@@ -1,0 +1,3 @@
+- [ ] Build passes
+- [ ] Tests pass
+- [ ] Screenshots attached if UI changed
